@@ -1,0 +1,2 @@
+protected tests 24576 cases with actual external influence 177
+common multiplicities [75, 75, 1] out of 256 two-period laws 32

@@ -1,0 +1,6 @@
+renewal entries: 2040
+length 1 observed words 2 restricted mass 68769/262144
+length 2 observed words 4 restricted mass 245673/1048576
+length 3 observed words 8 restricted mass 238383/1048576
+length 4 observed words 16 restricted mass 59049/262144
+rejected boundary controls: 12

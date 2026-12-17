@@ -1,0 +1,6 @@
+interface-dependent renewal entries 2040
+no-crossing probabilities 47/144 29/144
+1 2 nonzero words; both boundary swaps rejected
+2 4 nonzero words; both boundary swaps rejected
+3 8 nonzero words; both boundary swaps rejected
+4 16 nonzero words; both boundary swaps rejected
